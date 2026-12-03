@@ -4,7 +4,7 @@
 
 # Maximiliano Roca
 
-**Inspector de Calidad que programa las herramientas que usa en planta**
+**Analista de Calidad que usa programación para crear las herramientas que necesita en planta**
 
 [![GitHub](https://img.shields.io/badge/GitHub-roca--byte-0f5c6e?style=flat-square&logo=github&logoColor=white)](https://github.com/roca-byte)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maximiliano_Roca-0f5c6e?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maximiliano-roca-120b69235)
@@ -16,13 +16,24 @@
 
 ### 👋 Sobre mí
 
-Trabajo en control de calidad de planta. Lo que veo todos los días son planillas en papel,
-Excel que se pasan en limpio al final del turno e informes que se arman a mano. Por eso
-estudio desarrollo de software: para convertir esas tareas en apps simples que se usan
-**desde el celular o la tablet, en la línea, con guantes y aunque no haya señal**.
+Soy **analista de calidad, no programador**. Trabajo en control de calidad de planta y lo que
+veo todos los días son planillas en papel, Excel que se pasan en limpio al final del turno e
+informes que se arman a mano. Uso la programación como una herramienta más de mi trabajo:
+para convertir esas tareas en apps simples que se usan **desde el celular o la tablet, en la
+línea, con guantes y aunque no haya señal**.
 
 Todas mis apps forman la suite **QualityOS**: una misma forma de trabajar y una misma identidad
 visual, cada una enfocada en una tarea concreta de calidad.
+
+---
+
+### 🤖 Cómo se hicieron estas apps (transparencia)
+
+Todas las apps de este perfil están **desarrolladas con asistencia de inteligencia artificial**.
+Mi parte es la de analista de calidad: detecto el problema en planta, defino qué tiene que
+registrar cada app, las reglas del proceso (lotes, no conformidades, plazos, KPIs), pruebo cada
+versión en la línea y decido qué se cambia. Gran parte del código lo generé con herramientas de
+IA y lo reviso, lo pruebo y lo mantengo yo, mientras aprendo programación en la Tecnicatura.
 
 ---
 
@@ -88,19 +99,20 @@ Documento revisiones, laboratorios y notas en mi [bitácora de seguridad](https:
 
 ### 🎓 Formación
 
-- **Tecnicatura Universitaria en Desarrollo de Software** · Universidad Provincial de Ezeiza (UPE) · *en curso, 1er año*
-- **Diplomatura en Gestión Integral de la Calidad** · UTN FRRe · *en curso, finaliza en noviembre de 2026*
-- **Diplomatura en Programación Web Full Stack IA Assisted** · UTN FRRe · *en curso*
+- **Diplomatura en Gestión Integral de la Calidad** · UTN FRRe · *finalizada en noviembre de 2026 (160 h)*: ISO 9001:2015, Auditoría de la Calidad, Diagnóstico y Control de Procesos, Mejora Continua y Lean Six Sigma
+- **Diplomatura en Buenas Prácticas de Manufactura (BPM)** · UTN San Nicolás · *en curso*
+- **Tecnicatura Universitaria en Desarrollo de Software** · Universidad Provincial de Ezeiza (UPE) · *en curso*
 - **Técnico en Informática** · Escuela Técnica N°1 de Quilmes · 2019
+- **Cursos:** HTML y CSS · Platzi · 2022
 
 ---
 
 ### 🧰 Herramientas y conocimientos
 
-- **Programación:** C (en aprendizaje), HTML, CSS, JavaScript
+- **Programación (nivel inicial):** HTML, CSS, JavaScript · C (en aprendizaje)
 - **Herramientas:** Git, GitHub, GitHub Pages, Supabase (Postgres, RLS), VS Code
 - **Seguridad:** RLS y permisos en Postgres, prevención de XSS, revisión de secretos y de dependencias vulnerables (CVE), OWASP Top 10 (en aprendizaje)
-- **Calidad:** ISO 9001, No Conformidades, acciones correctivas, análisis de causa raíz (Ishikawa, 5 por qué, Pareto), control en línea, informes de desvíos, KPIs de calidad
+- **Calidad:** ISO 9001:2015, BPM/GMP, auditoría interna, Lean Six Sigma, No Conformidades, acciones correctivas, análisis de causa raíz (Ishikawa, 5 por qué, Pareto), control en línea, liberación de lotes, informes de desvíos, KPIs de calidad
 
 ---
 
