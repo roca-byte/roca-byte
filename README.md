@@ -4,7 +4,7 @@
 
 # Maximiliano Roca
 
-**Analista de Calidad que usa programación para crear las herramientas que necesita en planta**
+**Inspector de Control de Calidad que usa programación para crear las herramientas que necesita en planta**
 
 [![GitHub](https://img.shields.io/badge/GitHub-roca--byte-0f5c6e?style=flat-square&logo=github&logoColor=white)](https://github.com/roca-byte)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maximiliano_Roca-0f5c6e?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maximiliano-roca-120b69235)
@@ -16,7 +16,7 @@
 
 ### 👋 Sobre mí
 
-Soy **analista de calidad, no programador**. Trabajo en control de calidad de planta y lo que
+Soy **inspector de control de calidad, no programador**. Trabajo en control de calidad de planta y lo que
 veo todos los días son planillas en papel, Excel que se pasan en limpio al final del turno e
 informes que se arman a mano. Uso la programación como una herramienta más de mi trabajo:
 para convertir esas tareas en apps simples que se usan **desde el celular o la tablet, en la
@@ -30,7 +30,7 @@ visual, cada una enfocada en una tarea concreta de calidad.
 ### 🤖 Cómo se hicieron estas apps (transparencia)
 
 Todas las apps de este perfil están **desarrolladas con asistencia de inteligencia artificial**.
-Mi parte es la de analista de calidad: detecto el problema en planta, defino qué tiene que
+Mi parte es la de inspector de control de calidad: detecto el problema en planta, defino qué tiene que
 registrar cada app, las reglas del proceso (lotes, no conformidades, plazos, KPIs), pruebo cada
 versión en la línea y decido qué se cambia. Gran parte del código lo generé con herramientas de
 IA y lo reviso, lo pruebo y lo mantengo yo, mientras aprendo programación en la Tecnicatura.
