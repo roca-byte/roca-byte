@@ -4,7 +4,7 @@
 
 # Maximiliano Roca
 
-**Inspector de Control de Calidad que usa programación para crear las herramientas que necesita en planta**
+**Control de calidad en planta, orientado a Análisis de Calidad · uso programación para crear las herramientas que necesito en planta**
 
 [![GitHub](https://img.shields.io/badge/GitHub-roca--byte-0f5c6e?style=flat-square&logo=github&logoColor=white)](https://github.com/roca-byte)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maximiliano_Roca-0f5c6e?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maximiliano-roca-120b69235)
@@ -16,7 +16,7 @@
 
 ### 👋 Sobre mí
 
-Soy **inspector de control de calidad, no programador**. Trabajo en control de calidad de planta y lo que
+Trabajo en **control de calidad de planta** y no soy programador. Lo que
 veo todos los días son planillas en papel, Excel que se pasan en limpio al final del turno e
 informes que se arman a mano. Uso la programación como una herramienta más de mi trabajo:
 para convertir esas tareas en apps simples que se usan **desde el celular o la tablet, en la
@@ -30,7 +30,7 @@ visual, cada una enfocada en una tarea concreta de calidad.
 ### 🤖 Cómo se hicieron estas apps (transparencia)
 
 Todas las apps de este perfil están **desarrolladas con asistencia de inteligencia artificial**.
-Mi parte es la de inspector de control de calidad: detecto el problema en planta, defino qué tiene que
+Mi parte es la de control de calidad: detecto el problema en planta, defino qué tiene que
 registrar cada app, las reglas del proceso (lotes, no conformidades, plazos, KPIs), pruebo cada
 versión en la línea y decido qué se cambia. Gran parte del código lo generé con herramientas de
 IA y lo reviso, lo pruebo y lo mantengo yo, mientras aprendo programación en la Tecnicatura.
@@ -68,6 +68,17 @@ la reconstruí desde cero sobre **Supabase**.
 | [**informeCalidad**](https://github.com/roca-byte/informeCalidad) | Informe de Estado de Planta desde el celular: desvíos con fotos, acción correctiva y PDF listo para enviar | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/informeCalidad/) · [Video](https://github.com/roca-byte/informeCalidad/blob/main/docs/video/informeCalidad-demo.mp4) · [Guía](https://github.com/roca-byte/informeCalidad/blob/main/docs/GUIA.md) |
 | [**calidad-no-conformidades**](https://github.com/roca-byte/calidad-no-conformidades) | Registro mensual de No Conformidades tipo planilla, con KPIs, severidad sugerida, plazos y exportación a Excel | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/calidad-no-conformidades/) · [Video](https://github.com/roca-byte/calidad-no-conformidades/blob/main/docs/video/calidad-no-conformidades-demo.mp4) · [Guía](https://github.com/roca-byte/calidad-no-conformidades/blob/main/docs/GUIA.md) |
 | [**causa-raiz**](https://github.com/roca-byte/causa-raiz) | Análisis de causa raíz de un problema: Ishikawa 6M, 5 por qué, plan de acción, verificación de eficacia y Pareto | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/causa-raiz/) · [Video](https://github.com/roca-byte/causa-raiz/blob/main/docs/video/causa-raiz-demo.mp4) · [Guía](https://github.com/roca-byte/causa-raiz/blob/main/docs/GUIA.md) |
+
+---
+
+### 🧩 Otros proyectos
+
+Apps fuera de la suite QualityOS, hechas con la misma forma de trabajar: simples, para el celular y pensadas para quien no es programador.
+
+| App | Qué resuelve | Stack |
+|-----|--------------|-------|
+| [**barber-turnos**](https://github.com/roca-byte/barber-turnos) | Reserva de turnos online para barberías: el cliente reserva sin crear cuenta y el barbero maneja su agenda desde un panel | HTML · CSS · JS · PWA · Supabase |
+| [**control-gastos**](https://github.com/roca-byte/control-gastos) | Gastos y ventas de un emprendimiento chico: cuánto deja cada producto por semana y por mes, sin cuentas ni servidor | HTML · CSS · JS · PWA |
 
 ---
 
