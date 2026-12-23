@@ -107,7 +107,7 @@ Todas las apps de este perfil están **desarrolladas con asistencia de inteligen
 Yo detecto el problema en planta, defino qué tiene que
 registrar cada app, las reglas del proceso (lotes, no conformidades, plazos, KPIs), pruebo cada
 versión en la línea y decido qué se cambia. Gran parte del código lo generé con herramientas de
-IA y lo reviso, lo pruebo y lo mantengo yo, mientras aprendo programación en la Tecnicatura.
+IA y lo reviso, lo pruebo y lo mantengo yo, mientras sigo aprendiendo programación por mi cuenta.
 
 ---
 
@@ -124,9 +124,9 @@ Documento revisiones, laboratorios y notas en mi [bitácora de seguridad](https:
 
 - **Diplomatura en Gestión Integral de la Calidad** · UTN FRRe · *finalizada en noviembre de 2026 (160 h)*: ISO 9001:2015, Auditoría de la Calidad, Diagnóstico y Control de Procesos, Mejora Continua y Lean Six Sigma
 - **Diplomatura en Buenas Prácticas de Manufactura (BPM)** · UTN San Nicolás · *en curso*
-- **Tecnicatura Universitaria en Desarrollo de Software** · Universidad Provincial de Ezeiza (UPE) · *en curso*
+- **Tecnicatura Universitaria en Higiene y Seguridad** · Universidad Provincial de Ezeiza (UPE) · *inscripto, inicio 2027*
 - **Técnico en Informática** · Escuela Técnica N°1 de Quilmes · 2019
-- **Cursos:** HTML y CSS · Platzi · 2022
+- **Cursos:** HTML y CSS · Platzi · 2022 — HTML y CSS · Google · 2022 — Programación con IA · YouTube
 
 ---
 
