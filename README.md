@@ -4,7 +4,7 @@
 
 # Maximiliano Roca
 
-**Control de calidad en planta, orientado a Análisis de Calidad · uso programación para crear las herramientas que necesito en planta**
+**Hago apps para calidad en planta que funcionan sin señal** · control de lotes, recorridas de línea, no conformidades e informes, desde la tablet o el celular
 
 [![GitHub](https://img.shields.io/badge/GitHub-roca--byte-0f5c6e?style=flat-square&logo=github&logoColor=white)](https://github.com/roca-byte)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maximiliano_Roca-0f5c6e?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maximiliano-roca-120b69235)
@@ -16,24 +16,26 @@
 
 ### 👋 Sobre mí
 
-Trabajo en **control de calidad de planta** y no soy programador. Lo que
-veo todos los días son planillas en papel, Excel que se pasan en limpio al final del turno e
-informes que se arman a mano. Uso la programación como una herramienta más de mi trabajo:
-para convertir esas tareas en apps simples que se usan **desde el celular o la tablet, en la
-línea, con guantes y aunque no haya señal**.
+Vengo del **control de calidad en planta**. Conozco de primera mano las planillas en papel, el
+Excel que se pasa en limpio al final del turno y los informes que se arman a mano. Por eso hago
+apps simples que reemplazan ese trabajo y se usan **en la línea, con guantes y aunque no haya
+señal**.
 
-Todas mis apps forman la suite **QualityOS**: una misma forma de trabajar y una misma identidad
-visual, cada una enfocada en una tarea concreta de calidad.
+Todas forman la suite **QualityOS**: una misma forma de trabajar, cada app enfocada en una tarea
+concreta de calidad.
 
 ---
 
-### 🤖 Cómo se hicieron estas apps (transparencia)
+### 🚀 Qué ofrezco
 
-Todas las apps de este perfil están **desarrolladas con asistencia de inteligencia artificial**.
-Mi parte es la de control de calidad: detecto el problema en planta, defino qué tiene que
-registrar cada app, las reglas del proceso (lotes, no conformidades, plazos, KPIs), pruebo cada
-versión en la línea y decido qué se cambia. Gran parte del código lo generé con herramientas de
-IA y lo reviso, lo pruebo y lo mantengo yo, mientras aprendo programación en la Tecnicatura.
+- **QualityOS para tu planta.** Control de lotes de punta a punta, multiempresa y sin señal.
+  Ofrezco un **piloto gratis** a cambio de tu opinión sobre la app.
+- **Software a medida.** Si tu planta o tu negocio todavía depende de planillas en papel o de
+  un Excel que nadie quiere completar, lo convierto en una app para el celular.
+- **Apps gratis para probar ya.** Causa raíz, No Conformidades, Informe de Estado de Planta,
+  Control de Línea y MASH Check son libres (licencia MIT) y no necesitan cuenta.
+
+**[📩 Pedí tu piloto de QualityOS](mailto:maxyroca7@gmail.com?subject=Piloto%20de%20QualityOS)**
 
 ---
 
@@ -54,7 +56,7 @@ la reconstruí desde cero sobre **Supabase**.
   pisar cambios de otros equipos.
 - **Auditoría** de cada versión de cada lote y **registro imprimible** en A4.
 
-[Ver el repositorio](https://github.com/roca-byte/qualityos) · [Abrir la app](https://roca-byte.github.io/qualityos/) (acceso por invitación)
+[Ver el repositorio](https://github.com/roca-byte/qualityos) · [Abrir la app](https://roca-byte.github.io/qualityos/) (tocá **“Probar sin cuenta (demo)”**)
 
 ---
 
@@ -96,6 +98,16 @@ Apps fuera de la suite QualityOS, hechas con la misma forma de trabajar: simples
   con datos de ejemplo inventados.
 - **Misma identidad:** teal profundo `#0F5C6E`, verde acento `#00A884`, modo claro u oscuro
   según el sistema y la misma barra superior con la marca **Q**.
+
+---
+
+### 🤖 Cómo hago estas apps (transparencia)
+
+Todas las apps de este perfil están **desarrolladas con asistencia de inteligencia artificial**.
+Yo detecto el problema en planta, defino qué tiene que
+registrar cada app, las reglas del proceso (lotes, no conformidades, plazos, KPIs), pruebo cada
+versión en la línea y decido qué se cambia. Gran parte del código lo generé con herramientas de
+IA y lo reviso, lo pruebo y lo mantengo yo, mientras aprendo programación en la Tecnicatura.
 
 ---
 
