@@ -119,16 +119,6 @@ Apps propias, aparte de QualityOS. Son libres (licencia MIT), no piden cuenta y 
 
 ---
 
-### 🤖 Cómo hago estas apps (transparencia)
-
-Todas las apps de este perfil están **desarrolladas con asistencia de inteligencia artificial**.
-Yo detecto el problema en planta, defino qué tiene que
-registrar cada app, las reglas del proceso (lotes, no conformidades, plazos, KPIs), pruebo cada
-versión en la línea y decido qué se cambia. Gran parte del código lo generé con herramientas de
-IA y lo reviso, lo pruebo y lo mantengo yo, mientras sigo aprendiendo programación por mi cuenta.
-
----
-
 ### 🔒 Seguridad
 
 Estoy aprendiendo ciberseguridad y aplico lo que aprendo a mis propias apps.
