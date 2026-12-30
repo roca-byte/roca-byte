@@ -131,7 +131,7 @@ Documento revisiones, laboratorios y notas en mi [bitácora de seguridad](https:
 ### 🎓 Formación
 
 - **Diplomatura en Gestión Integral de la Calidad** · UTN FRRe · *finalizada en noviembre de 2026 (160 h)*: ISO 9001:2015, Auditoría de la Calidad, Diagnóstico y Control de Procesos, Mejora Continua y Lean Six Sigma
-- **Diplomatura en Buenas Prácticas de Manufactura (BPM)** · UTN San Nicolás · *en curso*
+- **Diplomatura en Buenas Prácticas de Manufactura (BPM)** · UTN San Nicolás · *en pausa*: aprobado el curso Auditoría interna y a terceros GMP/BPM (30 h, febrero 2026)
 - **Tecnicatura Universitaria en Higiene y Seguridad** · Universidad Provincial de Ezeiza (UPE) · *inscripto, inicio 2027*
 - **Técnico en Informática** · Escuela Técnica N°1 de Quilmes · 2019
 - **Cursos:** HTML y CSS · Platzi · 2022 — HTML y CSS · Google · 2022 — Programación con IA · YouTube
