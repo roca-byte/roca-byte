@@ -1,11 +1,12 @@
 <div align="center">
 
-<img src="banner.svg" alt="QualityOS — sistema de gestión de calidad" width="100%">
+<img src="banner.jpg" alt="Roca-Byte: documentación de calidad y control de datos" width="100%">
 
 # Maximiliano Roca
 
-**Hago apps para calidad en planta que funcionan sin señal** · control de lotes, recorridas de línea, no conformidades e informes, desde la tablet o el celular
+**Documentación de calidad y control de datos para pymes** · procedimientos e instructivos, planillas de control y registros, y pasar papel o PDF a planillas
 
+[![Web](https://img.shields.io/badge/Web-roca--byte.github.io-0f5c6e?style=flat-square&logo=googlechrome&logoColor=white)](https://roca-byte.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-roca--byte-0f5c6e?style=flat-square&logo=github&logoColor=white)](https://github.com/roca-byte)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maximiliano_Roca-0f5c6e?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maximiliano-roca-120b69235)
 [![Email](https://img.shields.io/badge/Email-maxyroca7@gmail.com-0f5c6e?style=flat-square&logo=gmail&logoColor=white)](mailto:maxyroca7@gmail.com)
@@ -16,26 +17,36 @@
 
 ### 👋 Sobre mí
 
-Vengo del **control de calidad en planta**. Conozco de primera mano las planillas en papel, el
-Excel que se pasa en limpio al final del turno y los informes que se arman a mano. Por eso hago
-apps simples que reemplazan ese trabajo y se usan **en la línea, con guantes y aunque no haya
-señal**.
+Vengo del **control de calidad en planta**: más de 4 años con planillas en papel, el Excel que se
+pasa en limpio al final del turno y los informes que se arman a mano. Hoy ayudo a pymes a tener su
+**documentación de calidad** y sus **datos** en orden, desde Ezeiza y a distancia.
 
-Todas forman la suite **QualityOS**: una misma forma de trabajar, cada app enfocada en una tarea
-concreta de calidad.
+Además hago apps propias, simples y para el celular, que se usan **en la línea, con guantes y aunque
+no haya señal**.
 
 ---
 
 ### 🚀 Qué ofrezco
 
-- **QualityOS para tu planta.** Control de lotes de punta a punta, multiempresa y sin señal.
-  Ofrezco un **piloto gratis** a cambio de tu opinión sobre la app.
-- **Software a medida.** Si tu planta o tu negocio todavía depende de planillas en papel o de
-  un Excel que nadie quiere completar, lo convierto en una app para el celular.
-- **Apps gratis para probar ya.** Causa raíz, No Conformidades, Informe de Estado de Planta,
-  Control de Línea y MASH Check son libres (licencia MIT) y no necesitan cuenta.
+**Servicios**
 
-**[📩 Pedí tu piloto de QualityOS](mailto:maxyroca7@gmail.com?subject=Piloto%20de%20QualityOS)**
+- **Procedimientos e instructivos de calidad.** Procedimientos, instructivos y registros claros,
+  listos para usar en tu planta o tu pyme.
+- **Planillas de control y registros.** Planillas en Excel o Google Sheets con controles que marcan
+  errores, faltantes y lo que sale de rango.
+- **Del papel o PDF a planillas.** Paso a planillas lo que tenés en papel, en PDF o en fotos, y
+  reviso cada dato contra el original.
+- **Asistencia administrativa.** Correo, agenda, documentos, carga de pedidos y seguimiento de
+  clientes, a distancia.
+
+**Apps**
+
+- **QualityOS para tu planta.** Control de lotes de punta a punta, multiempresa y sin señal, con
+  **piloto gratis** a cambio de tu opinión.
+- **Apps gratis para probar ya.** MASH Check, Control de Gastos y cuatro apps de QualityOS son
+  libres (licencia MIT) y no necesitan cuenta. ¿La querés adaptada a tu empresa? Escribime.
+
+**[💬 Escribime desde la web](https://roca-byte.github.io/)** · **[📩 Pedí tu piloto de QualityOS](mailto:maxyroca7@gmail.com?subject=Piloto%20de%20QualityOS)**
 
 ---
 
@@ -66,21 +77,28 @@ la reconstruí desde cero sobre **Supabase**.
 |-----|--------------|-------|---------|
 | [**qualityos**](https://github.com/roca-byte/qualityos) | Control de lotes: control en línea por pallet, control final y dictamen, multiempresa y sin señal | HTML · CSS · JS · PWA · Supabase | [Abrir](https://roca-byte.github.io/qualityos/) · [Video](https://github.com/roca-byte/qualityos/blob/main/docs/video/qualityos-demo.mp4) · [Guía](https://github.com/roca-byte/qualityos/blob/main/docs/GUIA.md) |
 | [**controlLinea**](https://github.com/roca-byte/controlLinea) | Recorridas de control en líneas de envasado y control final de lotes, con reporte gráfico del día en PDF | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/controlLinea/) · [Video](https://github.com/roca-byte/controlLinea/blob/main/docs/video/control-linea-demo.mp4) · [Guía](https://github.com/roca-byte/controlLinea/blob/main/docs/GUIA.md) |
-| [**mash-check**](https://github.com/roca-byte/mash-check) | Planillas de Seguridad e Higiene (botiquines, tableros eléctricos, absorbentes) con constructor de planillas propias | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/mash-check/) · [Video](https://github.com/roca-byte/mash-check/blob/main/docs/video/mash-check-demo.mp4) · [Guía](https://github.com/roca-byte/mash-check/blob/main/docs/GUIA.md) |
 | [**informeCalidad**](https://github.com/roca-byte/informeCalidad) | Informe de Estado de Planta desde el celular: desvíos con fotos, acción correctiva y PDF listo para enviar | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/informeCalidad/) · [Video](https://github.com/roca-byte/informeCalidad/blob/main/docs/video/informeCalidad-demo.mp4) · [Guía](https://github.com/roca-byte/informeCalidad/blob/main/docs/GUIA.md) |
 | [**calidad-no-conformidades**](https://github.com/roca-byte/calidad-no-conformidades) | Registro mensual de No Conformidades tipo planilla, con KPIs, severidad sugerida, plazos y exportación a Excel | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/calidad-no-conformidades/) · [Video](https://github.com/roca-byte/calidad-no-conformidades/blob/main/docs/video/calidad-no-conformidades-demo.mp4) · [Guía](https://github.com/roca-byte/calidad-no-conformidades/blob/main/docs/GUIA.md) |
 | [**causa-raiz**](https://github.com/roca-byte/causa-raiz) | Análisis de causa raíz de un problema: Ishikawa 6M, 5 por qué, plan de acción, verificación de eficacia y Pareto | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/causa-raiz/) · [Video](https://github.com/roca-byte/causa-raiz/blob/main/docs/video/causa-raiz-demo.mp4) · [Guía](https://github.com/roca-byte/causa-raiz/blob/main/docs/GUIA.md) |
 
 ---
 
-### 🧩 Otros proyectos
+### 🆓 Apps gratis
 
-Apps fuera de la suite QualityOS, hechas con la misma forma de trabajar: simples, para el celular y pensadas para quien no es programador.
+Apps propias, aparte de QualityOS. Son libres (licencia MIT), no piden cuenta y funcionan sin señal.
+
+| App | Qué resuelve | Stack | Probala |
+|-----|--------------|-------|---------|
+| [**mash-check**](https://github.com/roca-byte/mash-check) | Seguridad e Higiene: planillas de control (botiquines, tableros eléctricos, absorbentes o las tuyas) y reporte del día | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/mash-check/) · [Video](https://github.com/roca-byte/mash-check/blob/main/docs/video/mash-check-demo.mp4) · [Guía](https://github.com/roca-byte/mash-check/blob/main/docs/GUIA.md) |
+| [**control-gastos**](https://github.com/roca-byte/control-gastos) | Gastos y ventas de un emprendimiento chico: cuánto deja cada producto por semana y por mes, sin cuentas ni servidor | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/control-gastos/) · [Video](https://github.com/roca-byte/control-gastos/blob/main/docs/video/control-gastos-demo.mp4) · [Guía](https://github.com/roca-byte/control-gastos/blob/main/docs/GUIA.md) |
+
+---
+
+### 🧩 Otros proyectos
 
 | App | Qué resuelve | Stack |
 |-----|--------------|-------|
 | [**barber-turnos**](https://github.com/roca-byte/barber-turnos) | Reserva de turnos online para barberías: el cliente reserva sin crear cuenta y el barbero maneja su agenda desde un panel | HTML · CSS · JS · PWA · Supabase |
-| [**control-gastos**](https://github.com/roca-byte/control-gastos) | Gastos y ventas de un emprendimiento chico: cuánto deja cada producto por semana y por mes, sin cuentas ni servidor | HTML · CSS · JS · PWA |
 
 ---
 
@@ -141,12 +159,13 @@ Documento revisiones, laboratorios y notas en mi [bitácora de seguridad](https:
 
 ### 📫 Contacto
 
+- 🌐 [roca-byte.github.io](https://roca-byte.github.io/) (con botón de WhatsApp)
 - 📧 [maxyroca7@gmail.com](mailto:maxyroca7@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/maximiliano-roca-120b69235)
 - 🐙 [github.com/roca-byte](https://github.com/roca-byte)
 
 <div align="center">
 
-**QualityOS** · Hecho para resolver problemas reales de planta
+**Roca-Byte** · Documentación de calidad y control de datos para pymes
 
 </div>
