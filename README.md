@@ -6,10 +6,10 @@
 
 **Documentación de calidad y control de datos para pymes** · procedimientos e instructivos, planillas de control y registros, y pasar papel o PDF a planillas
 
-[![Web](https://img.shields.io/badge/Web-roca--byte.github.io-0f5c6e?style=flat-square&logo=googlechrome&logoColor=white)](https://roca-byte.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-roca--byte-0f5c6e?style=flat-square&logo=github&logoColor=white)](https://github.com/roca-byte)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maximiliano_Roca-0f5c6e?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maximiliano-roca-120b69235)
-[![Email](https://img.shields.io/badge/Email-maxyroca7@gmail.com-0f5c6e?style=flat-square&logo=gmail&logoColor=white)](mailto:maxyroca7@gmail.com)
+[![Web](https://img.shields.io/badge/Web-roca--byte.github.io-1d4ed8?style=flat-square&logo=googlechrome&logoColor=white)](https://roca-byte.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-roca--byte-1d4ed8?style=flat-square&logo=github&logoColor=white)](https://github.com/roca-byte)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maximiliano_Roca-1d4ed8?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maximiliano-roca-120b69235)
+[![Email](https://img.shields.io/badge/Email-maxyroca7@gmail.com-1d4ed8?style=flat-square&logo=gmail&logoColor=white)](mailto:maxyroca7@gmail.com)
 
 </div>
 
