@@ -128,23 +128,32 @@ Documento revisiones, laboratorios y notas en mi [bitácora de seguridad](https:
 
 ---
 
-### 🎓 Formación
+### 🎓 Formación académica
 
-- **Diplomatura en Gestión Integral de la Calidad** · UTN FRRe · *finalizada en noviembre de 2026 (160 h)*: ISO 9001:2015, Auditoría de la Calidad, Diagnóstico y Control de Procesos, Mejora Continua y Lean Six Sigma
-- **Diplomatura en Buenas Prácticas de Manufactura (BPM)** · UTN San Nicolás · *en pausa*: aprobado el curso Auditoría interna y a terceros GMP/BPM (30 h, febrero 2026)
-- **Tecnicatura Universitaria en Higiene y Seguridad** · Universidad Provincial de Ezeiza (UPE) · *inscripto, inicio 2027*
-- **Técnico en Informática** · Escuela Técnica N°1 de Quilmes · 2008–2019
-- **Certificados de Platzi (2022):** [Curso Definitivo de HTML y CSS](https://platzi.com/p/rocamaximiliano17/curso/2008-course/diploma/detalle/) · [Curso de Frontend Developer](https://platzi.com/p/rocamaximiliano17/curso/2467-course/diploma/detalle/) · [Curso Básico de JavaScript](https://platzi.com/p/rocamaximiliano17/curso/1814-course/diploma/detalle/) · [Curso Básico de Computadores e Informática](https://platzi.com/p/rocamaximiliano17/curso/2793-course/diploma/detalle/)
-- **Cursos:** HTML y CSS · Google · 2022
+- **Diplomatura en Gestión Integral de la Calidad** · UTN FRRe · Finalizada en noviembre de 2026 (160 h).
+  - ISO 9001:2015, Auditoría, Mejora Continua, Diagnóstico y Control de Procesos, Lean Six Sigma.
+- **Diplomatura en Buenas Prácticas de Manufactura (BPM)** · UTN San Nicolás · En curso.
+  - 1 de 3 cursos aprobado. Auditoría Interna y a Terceros GMP/BPM.
+- **Tecnicatura Universitaria en Higiene y Seguridad** · Universidad Provincial de Ezeiza · Inscripto, inicio 2027.
+- **Técnico en Informática** · E.E.S.T. N.º 1 de Quilmes · 2019.
+
+### 📚 Cursos complementarios
+
+- Gestión de Calidad ISO 9001 · Edutin Academy · 2026.
+- [Curso Definitivo de HTML y CSS](https://platzi.com/p/rocamaximiliano17/curso/2008-course/diploma/detalle/) · Platzi · 2022.
+- [Curso de Frontend Developer](https://platzi.com/p/rocamaximiliano17/curso/2467-course/diploma/detalle/) · Platzi · 2022.
+- [Curso Básico de JavaScript](https://platzi.com/p/rocamaximiliano17/curso/1814-course/diploma/detalle/) · Platzi · 2022.
+- [Curso Básico de Computadores e Informática](https://platzi.com/p/rocamaximiliano17/curso/2793-course/diploma/detalle/) · Platzi · 2022.
+- HTML y CSS · Google · 2022.
 
 ---
 
 ### 🧰 Herramientas y conocimientos
 
-- **Programación (nivel inicial):** HTML, CSS, JavaScript · C (en aprendizaje)
-- **Herramientas:** Git, GitHub, GitHub Pages, Supabase (Postgres, RLS), VS Code
-- **Seguridad:** RLS y permisos en Postgres, prevención de XSS, revisión de secretos y de dependencias vulnerables (CVE), OWASP Top 10 (en aprendizaje)
-- **Calidad:** ISO 9001:2015, BPM/GMP, auditoría interna, Lean Six Sigma, No Conformidades, acciones correctivas, análisis de causa raíz (Ishikawa, 5 por qué, Pareto), control en línea, liberación de lotes, informes de desvíos, KPIs de calidad
+- **Calidad:** ISO 9001:2015, BPM/GMP, auditoría interna, trazabilidad, muestreo, liberación y retención de lotes, no conformidades, Ishikawa, 5 porqués, Pareto y KPIs.
+- **Programación:** HTML, CSS y JavaScript (nivel inicial).
+- **Desarrollo:** Git, GitHub, GitHub Pages, Supabase, PostgreSQL, RLS y VS Code.
+- **Sistemas:** ERP ISIS, Excel intermedio-avanzado, Google Workspace y Microsoft Office.
 
 ---
 
