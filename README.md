@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="banner.jpg" alt="Roca-Byte: documentación de calidad y control de datos" width="100%">
+<img src="banner-web.jpg" alt="Roca-Byte: diseño web y aplicaciones para pymes" width="100%">
 
 # Maximiliano Roca
 
-**Documentación de calidad y control de datos para pymes** · procedimientos e instructivos, planillas de control y registros, y pasar papel o PDF a planillas
+**Diseño web y aplicaciones para pymes** · Soluciones web simples, diseñadas para funcionar.
 
 [![Web](https://img.shields.io/badge/Web-roca--byte.github.io-1d4ed8?style=flat-square&logo=googlechrome&logoColor=white)](https://roca-byte.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-roca--byte-1d4ed8?style=flat-square&logo=github&logoColor=white)](https://github.com/roca-byte)
@@ -17,40 +17,34 @@
 
 ### 👋 Sobre mí
 
-Vengo del **control de calidad en planta**: más de 4 años con planillas en papel, el Excel que se
-pasa en limpio al final del turno y los informes que se arman a mano. Hoy ayudo a pymes a tener su
-**documentación de calidad** y sus **datos** en orden, desde Ezeiza y a distancia.
-
-Además hago apps propias, simples y para el celular, que se usan **en la línea, con guantes y aunque
-no haya señal**.
+Soy técnico en Informática, con **+4 años de experiencia en control de calidad industrial**. Desarrollo sitios adaptados a celulares y aplicaciones web instalables (PWA), con requisitos claros y pruebas funcionales. Trabajo desde Ezeiza y a distancia.
 
 ---
 
 ### 🚀 Qué ofrezco
 
-**Servicios**
-
-- **Procedimientos e instructivos de calidad.** Procedimientos, instructivos y registros claros,
-  listos para usar en tu planta o tu pyme.
-- **Planillas de control y registros.** Planillas en Excel o Google Sheets con controles que marcan
-  errores, faltantes y lo que sale de rango.
-- **Del papel o PDF a planillas.** Paso a planillas lo que tenés en papel, en PDF o en fotos, y
-  reviso cada dato contra el original.
-- **Asistencia administrativa.** Correo, agenda, documentos, carga de pedidos y seguimiento de
-  clientes, a distancia.
-
-**Apps**
-
-- **QualityOS para tu planta.** Control de lotes de punta a punta, multiempresa y sin señal, con
-  **piloto gratis** a cambio de tu opinión.
-- **Apps gratis para probar ya.** MASH Check, Control de Gastos y cuatro apps de QualityOS son
-  libres (licencia MIT) y no necesitan cuenta. ¿La querés adaptada a tu empresa? Escribime.
+- Diseño de landing pages y sitios web responsivos para pymes.
+- Mejoras de sitios existentes y pruebas funcionales en celular y escritorio.
+- Aplicaciones web instalables (PWA) para necesidades concretas del negocio.
+- Soluciones digitales para calidad industrial, procedimientos, registros y control de datos.
 
 **[💬 Escribime desde la web](https://roca-byte.github.io/)** · **[📩 Pedí tu piloto de QualityOS](mailto:rocabyte.contacto@gmail.com?subject=Piloto%20de%20QualityOS)**
 
 ---
 
-### ⭐ Proyecto destacado: QualityOS · Control de lotes
+### ⭐ Portfolio web y PWA
+
+Proyectos propios, no encargos de clientes.
+
+| Proyecto | Qué resuelve | Stack | Probalo |
+|-----|--------------|-------|---------|
+| [**Roca-Byte**](https://github.com/roca-byte/roca-byte.github.io) | Sitio web comercial responsivo en español, inglés y portugués | HTML · CSS · JS | [Abrir](https://roca-byte.github.io/) |
+| [**barber-turnos**](https://github.com/roca-byte/barber-turnos) | Reserva de turnos online para barberías: el cliente reserva sin crear cuenta y el barbero maneja su agenda desde un panel | HTML · CSS · JS · PWA · Supabase | [Repositorio](https://github.com/roca-byte/barber-turnos) |
+| [**control-gastos**](https://github.com/roca-byte/control-gastos) | Gastos y ventas de un emprendimiento chico: cuánto deja cada producto por semana y por mes, sin cuentas ni servidor | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/control-gastos/) · [Video](https://github.com/roca-byte/control-gastos/blob/main/docs/video/control-gastos-demo.mp4) · [Guía](https://github.com/roca-byte/control-gastos/blob/main/docs/GUIA.md) |
+
+---
+
+### 🏭 Especialidad industrial: QualityOS · Control de lotes
 
 <a href="https://github.com/roca-byte/qualityos"><img src="logo.svg" alt="QualityOS" width="64" align="left"></a>
 
@@ -85,28 +79,19 @@ la reconstruí desde cero sobre **Supabase**.
 
 ### 🆓 Apps gratis
 
-Apps propias, aparte de QualityOS. Son libres (licencia MIT), no piden cuenta y funcionan sin señal.
+Apps propias, aparte de QualityOS. MASH Check y Control de Gastos son libres (licencia MIT), no piden cuenta y funcionan sin señal. Control de Gastos está en el portfolio destacado.
 
 | App | Qué resuelve | Stack | Probala |
 |-----|--------------|-------|---------|
 | [**mash-check**](https://github.com/roca-byte/mash-check) | Seguridad e Higiene: planillas de control (botiquines, tableros eléctricos, absorbentes o las tuyas) y reporte del día | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/mash-check/) · [Video](https://github.com/roca-byte/mash-check/blob/main/docs/video/mash-check-demo.mp4) · [Guía](https://github.com/roca-byte/mash-check/blob/main/docs/GUIA.md) |
-| [**control-gastos**](https://github.com/roca-byte/control-gastos) | Gastos y ventas de un emprendimiento chico: cuánto deja cada producto por semana y por mes, sin cuentas ni servidor | HTML · CSS · JS · PWA | [Abrir](https://roca-byte.github.io/control-gastos/) · [Video](https://github.com/roca-byte/control-gastos/blob/main/docs/video/control-gastos-demo.mp4) · [Guía](https://github.com/roca-byte/control-gastos/blob/main/docs/GUIA.md) |
-
----
-
-### 🧩 Otros proyectos
-
-| App | Qué resuelve | Stack |
-|-----|--------------|-------|
-| [**barber-turnos**](https://github.com/roca-byte/barber-turnos) | Reserva de turnos online para barberías: el cliente reserva sin crear cuenta y el barbero maneja su agenda desde un panel | HTML · CSS · JS · PWA · Supabase |
 
 ---
 
 ### 🛠️ Cómo construyo
 
-- **Hecho para la planta:** botones de al menos 48 px, pocos campos por pantalla y lenguaje
+- **Diseñado para el uso real:** en las apps de planta, botones de al menos 48 px, pocos campos por pantalla y lenguaje
   de todos los días.
-- **Funciona sin conexión:** todas las apps son PWA instalables que abren sin señal.
+- **Instalación y uso sin conexión:** las PWA propias se diseñan para abrir sin señal cuando corresponde.
 - **Simple a propósito:** HTML, CSS y JavaScript puros, sin frameworks ni build. Cualquiera
   puede abrir el código y entenderlo.
 - **Reglas separadas de la pantalla:** en QualityOS, Análisis Causa Raíz y el Registro de No
@@ -114,7 +99,7 @@ Apps propias, aparte de QualityOS. Son libres (licencia MIT), no piden cuenta y 
   permisos).
 - **Fácil de aprender:** cada app tiene una guía de uso con capturas y un video corto, hechos
   con datos de ejemplo inventados.
-- **Misma identidad:** teal profundo `#0F5C6E`, verde acento `#00A884`, modo claro u oscuro
+- **Identidad de la suite QualityOS:** teal profundo `#0F5C6E`, verde acento `#00A884`, modo claro u oscuro
   según el sistema y la misma barra superior con la marca **Q**.
 
 ---
@@ -153,7 +138,7 @@ Documento revisiones, laboratorios y notas en mi [bitácora de seguridad](https:
 - **Calidad:** ISO 9001:2015, BPM/GMP, auditoría interna, trazabilidad, muestreo, liberación y retención de lotes, no conformidades, Ishikawa, 5 porqués, Pareto y KPIs.
 - **Programación:** HTML, CSS y JavaScript (nivel inicial).
 - **Desarrollo:** Git, GitHub, GitHub Pages, Supabase, PostgreSQL, RLS y VS Code.
-- **Sistemas:** ERP ISIS, Excel intermedio-avanzado, Google Workspace y Microsoft Office.
+- **Sistemas:** ERP ISIS, Excel, Google Workspace y Microsoft Office.
 
 ---
 
@@ -166,6 +151,6 @@ Documento revisiones, laboratorios y notas en mi [bitácora de seguridad](https:
 
 <div align="center">
 
-**Roca-Byte** · Documentación de calidad y control de datos para pymes
+**Roca-Byte** · Diseño web y aplicaciones para pymes
 
 </div>
